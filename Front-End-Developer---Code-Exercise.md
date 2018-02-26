@@ -14,7 +14,9 @@
         - Explain an example of how this can be used in a real-world scenario
 
 
-### Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
+### Produce a .TSV
+
+Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
 
         - is_mobile
         - complete_device_name
@@ -27,7 +29,7 @@ Next, Parse through each line and extract those capabilities and display them ea
 Provide an example of a problem you might solve, if you implemented this app in a real world scenario.
 
 
-###    Information and Requirements:
+###    Information and Requirements for the TSV Output:
 
         Output format = ua \t is_mobile \t complete_device_name \t form_factor
         Data source = See file atttached: "ua.txt"

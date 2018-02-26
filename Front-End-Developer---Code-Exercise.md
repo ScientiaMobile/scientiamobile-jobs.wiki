@@ -5,7 +5,7 @@
 [Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)
 
 
-##    Code Exercise Summary:
+###    Code Exercise Summary:
 
         - Get familiar with our WURFL Cloud application
         - http://scientiamobile.com/wurflCloud/downloads
@@ -15,7 +15,7 @@
 
 
 
-##    Code Exercise Tasks:
+###    Code Exercise Tasks:
 
         1. Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
 
@@ -28,14 +28,14 @@
         3. Provide an example of a problem you might solve, if you implemented this app in a real world scenario.
 
 
-##    Information and Requirements:
+###    Information and Requirements:
 
         Output format = ua \t is_mobile \t complete_device_name \t form_factor
         Data source = See file atttached: "ua.txt"
         "UA" = That term stands for "User Agent"
 
 
-##    Deliverables:
+###    Deliverables:
 
     - Email your files directly back to us, within a ZIP file
         - Provide your output in a file named "output.tsv"

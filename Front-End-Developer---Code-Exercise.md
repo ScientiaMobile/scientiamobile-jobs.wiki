@@ -5,7 +5,7 @@
 [Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)
 
 
-###    Code Exercise Summary:
+###    Code Exercise:
 
         - Get familiar with our WURFL Cloud application
         - http://scientiamobile.com/wurflCloud/downloads
@@ -14,10 +14,7 @@
         - Explain an example of how this can be used in a real-world scenario
 
 
-
-###    Code Exercise Tasks:
-
-Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
+### Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
 
         - is_mobile
         - complete_device_name
@@ -43,11 +40,3 @@ Provide an example of a problem you might solve, if you implemented this app in 
         - Provide your output in a file named "output.tsv"
         - Include all the code you created to produce these results in a file  
     - Provide your response to the real-world example use-case question
-
-
-
-
-
-
-
-

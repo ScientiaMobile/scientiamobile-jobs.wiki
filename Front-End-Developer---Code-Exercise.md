@@ -9,7 +9,7 @@
 
         - Get familiar with our WURFL Cloud application
         - http://scientiamobile.com/wurflCloud/downloads
-        - Produce a .TSV output file and email back your results
+        - Produce a .TSV output file and commit your results
         - Provide the code you created to produce these results 
         - Explain an example of how this can be used in a real-world scenario
 

@@ -17,16 +17,17 @@
 
 ###    Code Exercise Tasks:
 
-        1. Make a script that creates a tab-delimited output (TSV file) of the following
- capabilities:
+Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
 
-            Capability 1 = is_mobile
-            Capability 2 = complete_device_name
-            Capability 3 = form_factor
+Capability 1 = is_mobile
+Capability 2 = complete_device_name
+Capability 3 = form_factor
 
-        2. Next, Parse through each line and extract those capabilities and display them each in a different, labeled column.
 
-        3. Provide an example of a problem you might solve, if you implemented this app in a real world scenario.
+Next, Parse through each line and extract those capabilities and display them each in a different, labeled column.
+
+
+Provide an example of a problem you might solve, if you implemented this app in a real world scenario.
 
 
 ###    Information and Requirements:

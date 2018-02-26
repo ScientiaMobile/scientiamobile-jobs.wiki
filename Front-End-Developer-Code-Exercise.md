@@ -30,7 +30,7 @@ Provide an example of a problem you might solve, if you implemented this app in 
     - Your GitHub URL has been sent to us at dev-jobs@scientiamobile.com
     - Your response to the real-world example use-case question has been provided
 
-## References:
+### References:
 
 
 - [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)

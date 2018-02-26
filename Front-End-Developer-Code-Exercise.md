@@ -1,10 +1,3 @@
-## Candidate Coding Exercise
-
-[UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
-
-[Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)
-
-
 ###    Summary:
 
         - Get familiar with our WURFL Cloud application
@@ -31,8 +24,15 @@ Provide an example of a problem you might solve, if you implemented this app in 
 
 ###    Completion criteria:
 
-    - The API Key is not present in your code (it has been obfuscated or abstracted)
-    - Your output file has been provided in a file named "output.tsv" 
-    - All the code you used to produce these results has been committed to your GitHub
-    - Your GitHub URL has been sent to us at dev-jobs@scientiamobile.com
-    - Your response to the real-world example use-case question has been provided
+- The API Key is not present in your code (it has been obfuscated or abstracted)
+- Your output file has been provided in a file named "output.tsv" 
+- All the code you used to produce these results has been committed to your GitHub
+- Your GitHub URL has been sent to us at dev-jobs@scientiamobile.com
+- Your response to the real-world example use-case question has been provided
+
+## References:
+
+
+- [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
+
+- [Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)

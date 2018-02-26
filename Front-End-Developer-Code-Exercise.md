@@ -1,4 +1,4 @@
-# Candidate Coding Exercise # 
+## Candidate Coding Exercise
 
 [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
 

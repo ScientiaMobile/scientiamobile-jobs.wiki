@@ -2,17 +2,17 @@
 
 [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
 
+[Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)
+
+
 ##    Code Exercise Summary:
 
         - Get familiar with our WURFL Cloud application
+        - http://scientiamobile.com/wurflCloud/downloads
         - Produce a .TSV output file and email back your results
         - Provide the code you created to produce these results 
         - Explain an example of how this can be used in a real-world scenario
 
-
-##    Description and Installation:
-
-        As a small coding exercise and to get to know one of our products, try to install our WURFL cloud app and get it working, with any of the versions listed here: http://scientiamobile.com/wurflCloud/downloads. For our purposes the Node.js (or PHP) version makes the most sense.
 
 
 ##    Code Exercise Tasks:
@@ -23,7 +23,7 @@
             Capability 2 = complete_device_name
             Capability 3 = form_factor
 
-        2. Next, Parse through each line and extract those capabilities and display them each in a different column.
+        2. Next, Parse through each line and extract those capabilities and display them each in a different, labeled column.
 
         3. Provide an example of a problem you might solve, if you implemented this app in a real world scenario.
 

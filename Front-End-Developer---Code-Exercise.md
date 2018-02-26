@@ -5,7 +5,7 @@
 [Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)
 
 
-###    Code Exercise:
+###    Summary:
 
         - Get familiar with our WURFL Cloud application
         - http://scientiamobile.com/wurflCloud/downloads

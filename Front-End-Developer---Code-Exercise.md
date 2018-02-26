@@ -19,9 +19,9 @@
 
 Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
 
-* Capability 1 = is_mobile
-* Capability 2 = complete_device_name
-* Capability 3 = form_factor
+* is_mobile
+* complete_device_name
+* form_factor
 
 
 Next, Parse through each line and extract those capabilities and display them each in a different, labeled column.

@@ -17,7 +17,8 @@
 
 ###    Code Exercise Tasks:
 
-        1. Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
+        1. Make a script that creates a tab-delimited output (TSV file) of the following
+ capabilities:
 
             Capability 1 = is_mobile
             Capability 2 = complete_device_name

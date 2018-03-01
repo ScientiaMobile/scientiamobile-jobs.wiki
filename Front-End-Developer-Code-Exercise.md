@@ -42,8 +42,8 @@ Provide an example of a problem you might solve, if you implemented this app in 
 
 ### How we will review your code exercise:
 
-- Readability
-- Functionality
-- Scalability
-- Technical choices
-- Experience level will be taken into consideration
+    - Readability
+    - Functionality
+    - Scalability
+    - Technical choices
+    - Experience level will be taken into consideration

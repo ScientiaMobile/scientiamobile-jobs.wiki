@@ -3,7 +3,8 @@
     - Get familiar with our WURFL Cloud application
     - http://scientiamobile.com/wurflCloud/downloads
     - Produce a .TSV output file and commit your results
-    - Provide the code you created to produce these results 
+    - Provide the code you created to produce these results
+    - Provide a README.md for your project as if this were a production service
     - Explain an example of how this can be used in a real-world scenario
 
 
@@ -28,6 +29,7 @@ Provide an example of a problem you might solve, if you implemented this app in 
     - Your output file has been provided in a file named "output.tsv" 
     - All the code you used to produce these results has been committed to your GitHub
     - Your response to the real-world example use-case question has been provided
+    - A README.md has been provided, as if this were a production service
     - Your GitHub URL has been sent to us at dev-jobs@scientiamobile.com
 
 

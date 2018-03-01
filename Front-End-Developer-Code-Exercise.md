@@ -38,3 +38,12 @@ Provide an example of a problem you might solve, if you implemented this app in 
 
 - [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
 - [Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)
+
+
+### How we will review your code exercise:
+
+- Readability
+- Functionality
+- Scalability
+- Technical choices
+- Experience level will be taken into consideration

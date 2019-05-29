@@ -48,8 +48,8 @@ https://github.com/WURFL/wurfl-cloud-client-nodejs
 ### References:
 
 
-    - [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
-    - [Register for a free WURFL Cloud account (choose "Lite")](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite)
+    [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
+    [Register for a free WURFL Cloud account (choose "Lite")](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite)
     - [Download client](https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=)
     - [Getting Started Guide](https://docs.scientiamobile.com/documentation/cloud/getting-started-with-wurfl-cloud)
     - [WURFL Product Documentation](https://docs.scientiamobile.com/)

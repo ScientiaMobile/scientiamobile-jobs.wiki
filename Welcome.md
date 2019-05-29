@@ -3,7 +3,7 @@ Welcome to ScientiaMobile!
 [Front End Developer Code Exercise](https://github.com/ScientiaMobile/front-end-developer/wiki/Front-End-Developer-Code-Exercise)
 
 
-[Full Stack Developer Code Exercise]https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/Full-Stack-Developer
+[Full Stack Developer Code Exercise](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/Full-Stack-Developer)
 
 ```
 In this example (above) the brand_name capability will not 

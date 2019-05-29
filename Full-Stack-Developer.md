@@ -41,7 +41,7 @@ Provide an example of a problem you might solve, if you implemented this app in 
 
 
 - [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
-- [Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)
+- [Download our WURFL Cloud application](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite)
 
 
 ### How we will review your code exercise:

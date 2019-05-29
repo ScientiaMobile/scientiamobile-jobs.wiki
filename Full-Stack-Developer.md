@@ -40,7 +40,7 @@ Provide an example of a problem you might solve, if you implemented this app in 
 ### References:
 
 
-- NEEDS UPDATE -- [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
+- [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
 - [Download our WURFL Cloud application](http://scientiamobile.com/wurflCloud/downloads)
 
 

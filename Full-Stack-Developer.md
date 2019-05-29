@@ -37,12 +37,11 @@ Full Stack Developer Code Exercise
     - A README.md has been provided, as if this were a production service
     - Your GitHub URL has been sent to us at dev-jobs@scientiamobile.com
 
-```
-**Please Note:**
+### Please Note:
 In this example (above) the brand_name capability will not 
 return the value called for in the code exercise:
 https://github.com/WURFL/wurfl-cloud-client-nodejs
-```
+
 
 
 ### References:

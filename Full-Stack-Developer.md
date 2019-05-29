@@ -1,0 +1,7 @@
+Welcome to ScientiaMobile!
+
+Front End Developer Code Exercise
+
+In this example (above) the brand_name capability will not 
+return the value called for in the code exercise:
+https://github.com/WURFL/wurfl-cloud-client-nodejs

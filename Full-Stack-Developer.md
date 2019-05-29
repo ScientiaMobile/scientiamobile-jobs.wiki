@@ -6,7 +6,7 @@ Full Stack Developer Code Exercise
 
     - Get familiar with our WURFL Cloud application, first register then download
     - Register for "Lite": https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite
-    - Download the free client: https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=
+    - Download free client: https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=
     - Produce a .TSV output file and commit your results
     - Provide the code you created to produce these results
     - Provide a README.md for your project as if this were a production service

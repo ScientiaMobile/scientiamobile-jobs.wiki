@@ -41,7 +41,7 @@ Provide an example of a problem you might solve, if you implemented this app in 
 
 
 - [UA.txt](https://github.com/ScientiaMobile/front-end-developer/wiki/UA.txt)
-- [Register for a free WURFL Cloud Lite account](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite)
+- [Register for a free WURFL Cloud account (choose Lite)](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite)
 - [Download our free WURFL Cloud Client](https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=)
 
 

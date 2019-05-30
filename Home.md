@@ -1,9 +1,11 @@
 **Welcome to the ScientiaMobile Jobs Wiki!**
 
+
+
 * [Front End Developer Code Exercise](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/Code-Exercise)
 
 
-* [Full Stack Developer Code Exercise](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/Full-Stack-Developer)
+* [Full Stack Developer Code Exercise](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/Code-Exercise)
 
 **Please Note:**
 In this example (above) the brand_name capability will not 

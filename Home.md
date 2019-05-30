@@ -8,7 +8,7 @@
 * [Front End Developer Code Exercise](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/Code-Exercise)
 
 **Please Note:**
-* In this example (above) the brand_name capability will not 
+* In the examples (above) the _brand_name_ capability will not 
 return the value called for in the code exercise: 
 https://github.com/WURFL/wurfl-cloud-client-nodejs 
 

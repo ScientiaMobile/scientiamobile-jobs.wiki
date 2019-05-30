@@ -1,6 +1,4 @@
-# Welcome to ScientiaMobile!
-
-## Code Exercise 
+## ScientiaMobile Developer Code Exercise 
 * Full Stack Developer
 * Front End Developer
 

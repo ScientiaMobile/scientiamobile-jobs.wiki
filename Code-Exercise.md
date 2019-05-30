@@ -1,6 +1,5 @@
 ## ScientiaMobile Developer Code Exercise 
-* Full Stack Developer
-* Front End Developer
+
 
 ###    Summary:
 

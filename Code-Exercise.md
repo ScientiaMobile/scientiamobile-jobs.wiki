@@ -42,15 +42,6 @@
     https://github.com/WURFL/wurfl-cloud-client-nodejs
 
 
-
-### References:
-
-* [UA.txt](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/UA.txt)
-* [Register here](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) - the WURFL Cloud "Lite" plan is free
-* [Download our free WURFL Cloud client](https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=)
-* [Getting Started Guide](https://docs.scientiamobile.com/documentation/cloud/getting-started-with-wurfl-cloud)
-* [WURFL Product Documentation](https://docs.scientiamobile.com/)
-
 ### How we will review your code exercise:
 
     - Readability
@@ -59,3 +50,11 @@
     - Technical choices
     - Experience level will be taken into consideration
 
+
+### References:
+
+* [UA.txt](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/UA.txt)
+* [Register here](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) - the WURFL Cloud "Lite" plan is free
+* [Download our free WURFL Cloud client](https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=)
+* [Getting Started Guide](https://docs.scientiamobile.com/documentation/cloud/getting-started-with-wurfl-cloud)
+* [WURFL Product Documentation](https://docs.scientiamobile.com/)

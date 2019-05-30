@@ -4,7 +4,7 @@
 ###    Summary:
 
     - Get familiar with our WURFL Cloud application
-    - [Register here](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) (the "Lite" plan is free)
+    [Register here](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) (the "Lite" plan is free)
     - Download client: https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=
     - Produce a .TSV output file and commit your results
     - Provide the code you created to produce these results

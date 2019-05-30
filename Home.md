@@ -1,5 +1,6 @@
 **Welcome to the ScientiaMobile Jobs Wiki!**
 
+Pease follow the links to find the proper code exercise:
 
 
 * [Full Stack Developer Code Exercise](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/Code-Exercise)

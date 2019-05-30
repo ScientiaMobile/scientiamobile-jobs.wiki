@@ -7,8 +7,7 @@
 
 * [Front End Developer Code Exercise](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/Code-Exercise)
 
+
 **Please Note:**
-* In the examples (above) the _brand_name_ capability will not 
-return the value called for in the code exercise: 
-https://github.com/WURFL/wurfl-cloud-client-nodejs 
+- If you have any questions along the way as you complete the Code Exercise, please [contact us](mailto:dev-jobs@scientiamobile.com?subject=Code-Exercise-Question) about it
 

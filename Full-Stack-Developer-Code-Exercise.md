@@ -1,4 +1,4 @@
-Welcome to ScientiaMobile!
+# Welcome to ScientiaMobile!
 
 Full Stack Developer Code Exercise
 

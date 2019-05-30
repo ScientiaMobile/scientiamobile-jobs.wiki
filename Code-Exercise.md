@@ -5,9 +5,9 @@
 
     Get familiar with our WURFL Cloud application
 
-    [Register here ](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) - the "Lite" plan is free
+    [Register here](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) - the "Lite" plan is free
 
-    [Download our free WURFL Cloud client ](https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=) 
+    [Download our free WURFL Cloud client](https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=) 
 
     Produce a .TSV output file and commit your results
 
@@ -59,7 +59,7 @@
 
     [UA.txt](https://github.com/ScientiaMobile/scientiamobile-jobs/wiki/UA.txt)
     [Register here](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) - the "Lite" plan is free
-    [Download our free WURFL Cloud client ](https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=) 
+    [Download our free WURFL Cloud client](https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=) 
     [Getting Started Guide](https://docs.scientiamobile.com/documentation/cloud/getting-started-with-wurfl-cloud)
     [WURFL Product Documentation resources](https://docs.scientiamobile.com/)
 

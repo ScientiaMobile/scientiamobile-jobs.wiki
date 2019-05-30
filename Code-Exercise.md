@@ -3,28 +3,28 @@
 
 ###    Summary:
 
-    Get familiar with our WURFL Cloud application
-    [Register here ](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) - the "Lite" plan is free.
-    Download client: https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=
-    Produce a .TSV output file and commit your results
-    Provide the code you created to produce these results
-    Provide a README.md for your project as if this were a production service
-    Explain an example of how this can be used in a real-world scenario
+Get familiar with our WURFL Cloud application
+[Register here ](https://my.scientiamobile.com/cloud/app/signup?plan=standard-lite) - the "Lite" plan is free
+Download client: https://github.com/search?q=org%3Awurfl+is%3Apublic+wurfl-cloud-client&type=
+Produce a .TSV output file and commit your results
+Provide the code you created to produce these results
+Provide a README.md for your project as if this were a production service
+Explain an example of how this can be used in a real-world scenario
 
 
 ### Produce a tab-delimited .TSV file
 
-* Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
+Make a script that creates a tab-delimited output (TSV file) of the following capabilities:
 
     - is_mobile
     - complete_device_name
     - form_factor
 
 
-* Next, Parse through each line and extract those capabilities and display them each in a different, labeled column.
+Next, Parse through each line and extract those capabilities and display them each in a different, labeled column.
 
 
-* Provide an example of a problem you might solve, if you implemented this app in a real world scenario.
+Provide an example of a problem you might solve, if you implemented this app in a real world scenario.
 
 
 ###    Completion criteria:
